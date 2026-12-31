@@ -1,0 +1,78 @@
+{
+    "geode": "5.11.2",
+    "gd": {
+        "win": "2.2081",
+        "android": "2.2081",
+        "mac": "2.2081",
+        "ios": "2.2081"
+    },
+    "id": "autodeco.clickbuffer",
+    "name": "Click Buffer",
+    "version": "v1.0.0",
+    "developer": "you",
+    "description": "Remembers a tap made a bit too early and performs it as soon as the game can.",
+    "settings": {
+        "buffer-ms": {
+            "type": "int",
+            "name": "Buffer length (ms)",
+            "description": "How long an early tap is remembered.",
+            "default": 100,
+            "min": 10,
+            "max": 500
+        },
+        "cube": {
+            "type": "bool",
+            "name": "Cube",
+            "description": "Use the click buffer as Cube.",
+            "default": true
+        },
+        "ship": {
+            "type": "bool",
+            "name": "Ship",
+            "description": "Use the click buffer as Ship. Short taps are held for the buffer length, which changes how you fly.",
+            "default": false
+        },
+        "ball": {
+            "type": "bool",
+            "name": "Ball",
+            "description": "Use the click buffer as Ball.",
+            "default": true
+        },
+        "ufo": {
+            "type": "bool",
+            "name": "UFO",
+            "description": "Use the click buffer as UFO.",
+            "default": true
+        },
+        "wave": {
+            "type": "bool",
+            "name": "Wave",
+            "description": "Use the click buffer as Wave. Short taps are held for the buffer length, which changes how you fly.",
+            "default": false
+        },
+        "robot": {
+            "type": "bool",
+            "name": "Robot",
+            "description": "Use the click buffer as Robot.",
+            "default": true
+        },
+        "spider": {
+            "type": "bool",
+            "name": "Spider",
+            "description": "Use the click buffer as Spider.",
+            "default": true
+        },
+        "swing": {
+            "type": "bool",
+            "name": "Swing",
+            "description": "Use the click buffer as Swing.",
+            "default": false
+        },
+        "safe-mode": {
+            "type": "bool",
+            "name": "Safe mode",
+            "description": "Do not save progress of an attempt in which the buffer changed a click.",
+            "default": true
+        }
+    }
+}
